@@ -1,16 +1,17 @@
-## Hi there 👋
+# 👋 Hola, soy Neus
 
-<!--
-**Neusgil/Neusgil** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Estudiante de Desarrollo Full Stack
 
-Here are some ideas to get you started:
+Estoy formándome como desarrolladora web y construyendo proyectos para poner en práctica todo lo que voy aprendiendo.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Actualmente trabajando con **HTML, CSS y Sass**  
+🌱 Aprendiendo **JavaScript y desarrollo Front-End**  
+🛠️ Utilizo **Git, GitHub y Visual Studio Code**  
+📚 Aprendiendo, creando y mejorando proyecto a proyecto
+
+
+## 🛠️ Tecnologías y herramientas
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,sass,js,git,github,vscode" />
+</p>
