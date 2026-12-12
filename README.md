@@ -10,7 +10,7 @@
   <a href="mailto:neussandra@outlook.com">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Email-neussandra%40outlook.com-0B2530?style=for-the-badge&amp;labelColor=071B24" />
-      <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Email-neussandra%40outlook.com-E5D7C0?style=for-the-badge&amp;labelColor=D4C0A1" />
+      <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Email-neussandra%40outlook.com-D3BC96?style=for-the-badge&amp;labelColor=BFA377" />
       <img alt="Email neussandra@outlook.com" src="https://img.shields.io/badge/Email-neussandra%40outlook.com-0B2530?style=for-the-badge&amp;labelColor=071B24" />
     </picture>
   </a>
@@ -18,14 +18,14 @@
   <a href="https://neusgil.github.io/CO-WECAN.LAB/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Flagship%20Live-co--Wecan.lab-E08250?style=for-the-badge&amp;labelColor=071B24" />
-      <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Flagship%20Live-co--Wecan.lab-B85324?style=for-the-badge&amp;labelColor=0D2733" />
+      <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Flagship%20Live-co--Wecan.lab-A8471B?style=for-the-badge&amp;labelColor=0D2733" />
       <img alt="Live Demo: co-Wecan.lab" src="https://img.shields.io/badge/Flagship%20Live-co--Wecan.lab-E08250?style=for-the-badge&amp;labelColor=071B24" />
     </picture>
   </a>
   &nbsp;
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Location-Madrid%2C%20Spain-113849?style=for-the-badge&amp;labelColor=071B24" />
-    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Location-Madrid%2C%20Spain-E5D7C0?style=for-the-badge&amp;labelColor=D4C0A1" />
+    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Location-Madrid%2C%20Spain-D3BC96?style=for-the-badge&amp;labelColor=BFA377" />
     <img alt="Based in Madrid, Spain" src="https://img.shields.io/badge/Location-Madrid%2C%20Spain-113849?style=for-the-badge&amp;labelColor=071B24" />
   </picture>
   <!--
@@ -34,7 +34,7 @@
   <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-URL">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/LinkedIn-Neus%20Gil-0B2530?style=for-the-badge&amp;labelColor=071B24" />
-      <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/LinkedIn-Neus%20Gil-E5D7C0?style=for-the-badge&amp;labelColor=D4C0A1" />
+      <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/LinkedIn-Neus%20Gil-D3BC96?style=for-the-badge&amp;labelColor=BFA377" />
       <img alt="LinkedIn Profile" src="https://img.shields.io/badge/LinkedIn-Neus%20Gil-0B2530?style=for-the-badge&amp;labelColor=071B24" />
     </picture>
   </a>
@@ -157,22 +157,13 @@ I am a **Full Stack Web Development student** building clean, responsive, and ac
 
 ## Technical Stack
 
-<p align="left">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,sass,js,vite,figma,git,github,vscode&amp;theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=html,css,sass,js,vite,figma,git,github,vscode&amp;theme=light" />
-    <img src="https://skillicons.dev/icons?i=html,css,sass,js,vite,figma,git,github,vscode&amp;theme=dark" alt="HTML5, CSS3, Sass, JavaScript, Vite, Figma, Git, GitHub, VS Code" />
-  </picture>
-</p>
-
-<!--
-  Tip to add new technologies as you progress in the course:
-  Just append the icon name (comma-separated) to the `i=...` list above in all 3 URLs.
-  Useful codes: ts, react, tailwind, nodejs, express, py, django, postgres, mysql, mongodb, docker, linux
--->
-
-- **Practices & Quality:** Sass 7-1 & BEM · Responsive & Mobile-First · WCAG 2.2 AA Accessibility · Technical SEO & Web Analytics Fundamentals
-- **Currently Expanding:** Full Stack Web Development — Backend Fundamentals & Databases
+| Area | Technologies & Practices |
+| :--- | :--- |
+| **Frontend & Styling** | HTML5 · CSS3 · Sass / SCSS (7-1 Architecture & BEM) · Responsive & Mobile-First |
+| **Programming & Build** | JavaScript (ES6+ Modular) · DOM & Event Handling · Vite |
+| **Quality, SEO & UX** | WCAG 2.2 AA Accessibility · Technical SEO · Web Usability & Analytics Fundamentals |
+| **Design & Workflow** | Figma (Design-to-Code) · Git · GitHub · GitHub Pages · VS Code |
+| **Currently Expanding** | Full Stack Web Development — Backend Fundamentals & Databases |
 
 ---
 

@@ -1,24 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="236" viewBox="0 0 920 236" role="img" aria-label="Neus Gil — Frontend Developer &amp; Full Stack Web Development Student">
   <defs>
     <linearGradient id="sandBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#ECE0CC" />
-      <stop offset="55%" stop-color="#E4D4BA" />
-      <stop offset="100%" stop-color="#D8C4A4" />
+      <stop offset="0%" stop-color="#DFCDAE" />
+      <stop offset="55%" stop-color="#D3BC96" />
+      <stop offset="100%" stop-color="#C4AA7E" />
     </linearGradient>
     <linearGradient id="sandLine" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#B85324" />
-      <stop offset="100%" stop-color="#114356" />
+      <stop offset="0%" stop-color="#A8471B" />
+      <stop offset="100%" stop-color="#0E3B4C" />
     </linearGradient>
     <linearGradient id="viteGradL" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#41D1FF" />
       <stop offset="100%" stop-color="#BD34FE" />
     </linearGradient>
     <pattern id="sandDots" width="22" height="22" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1.15" fill="#114356" opacity="0.14" />
+      <circle cx="2" cy="2" r="1.15" fill="#0E3B4C" opacity="0.16" />
     </pattern>
   </defs>
 
-  <rect width="920" height="236" rx="12" fill="url(#sandBg)" stroke="#BFA988" stroke-width="1.5" />
+  <rect width="920" height="236" rx="12" fill="url(#sandBg)" stroke="#A58A60" stroke-width="1.5" />
   <rect x="600" y="1" width="319" height="234" rx="11" fill="url(#sandDots)" />
 
   <!-- Top accent bar & eyebrow -->
@@ -95,9 +95,9 @@
   </g>
 
   <!-- Right editorial focus panel -->
-  <rect x="626" y="34" width="256" height="170" rx="10" fill="#F2E9DA" fill-opacity="0.88" stroke="#BFA988" stroke-width="1.2" />
-  <text x="646" y="62" fill="#114356" font-size="12" font-weight="700" letter-spacing="1.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">WHAT I BRING</text>
-  <line x1="646" y1="74" x2="862" y2="74" stroke="#CEBC9F" stroke-width="1" />
+  <rect x="626" y="34" width="256" height="170" rx="10" fill="#EAE0CE" fill-opacity="0.88" stroke="#A88E66" stroke-width="1.2" />
+  <text x="646" y="62" fill="#0E3B4C" font-size="12" font-weight="700" letter-spacing="1.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">WHAT I BRING</text>
+  <line x1="646" y1="74" x2="862" y2="74" stroke="#BFA680" stroke-width="1" />
 
   <circle cx="652" cy="98" r="3.5" fill="#B85324" />
   <text x="666" y="102" fill="#0F2934" font-size="13" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Clean Responsive UI &amp; Sass 7-1</text>
