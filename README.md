@@ -157,13 +157,22 @@ I am a **Full Stack Web Development student** building clean, responsive, and ac
 
 ## Technical Stack
 
-| Area | Technologies & Practices |
-| :--- | :--- |
-| **Frontend & Styling** | HTML5 · CSS3 · Sass / SCSS (7-1 Architecture & BEM) · Responsive & Mobile-First |
-| **Programming & Build** | JavaScript (ES6+ Modular) · DOM & Event Handling · Vite |
-| **Quality, SEO & UX** | WCAG 2.2 AA Accessibility · Technical SEO · Web Usability & Analytics Fundamentals |
-| **Design & Workflow** | Figma (Design-to-Code) · Git · GitHub · GitHub Pages · VS Code |
-| **Currently Expanding** | Full Stack Web Development — Backend Fundamentals & Databases |
+<p align="left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,sass,js,vite,figma,git,github,vscode&amp;theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=html,css,sass,js,vite,figma,git,github,vscode&amp;theme=light" />
+    <img src="https://skillicons.dev/icons?i=html,css,sass,js,vite,figma,git,github,vscode&amp;theme=dark" alt="HTML5, CSS3, Sass, JavaScript, Vite, Figma, Git, GitHub, VS Code" />
+  </picture>
+</p>
+
+<!--
+  Tip to add new technologies as you progress in the course:
+  Just append the icon name (comma-separated) to the `i=...` list above in all 3 URLs.
+  Useful codes: ts, react, tailwind, nodejs, express, py, django, postgres, mysql, mongodb, docker, linux
+-->
+
+- **Practices & Quality:** Sass 7-1 & BEM · Responsive & Mobile-First · WCAG 2.2 AA Accessibility · Technical SEO & Web Analytics Fundamentals
+- **Currently Expanding:** Full Stack Web Development — Backend Fundamentals & Databases
 
 ---
 
