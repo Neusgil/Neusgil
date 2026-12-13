@@ -28,17 +28,14 @@
     <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Location-Madrid%2C%20Spain-D3BC96?style=for-the-badge&amp;labelColor=BFA377" />
     <img alt="Based in Madrid, Spain" src="https://img.shields.io/badge/Location-Madrid%2C%20Spain-113849?style=for-the-badge&amp;labelColor=071B24" />
   </picture>
-  <!--
-  When your LinkedIn profile is updated, uncomment the block below and replace YOUR-LINKEDIN-URL:
   &nbsp;
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-URL">
+  <a href="https://www.linkedin.com/in/neus-gil-dev">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/LinkedIn-Neus%20Gil-0B2530?style=for-the-badge&amp;labelColor=071B24" />
       <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/LinkedIn-Neus%20Gil-D3BC96?style=for-the-badge&amp;labelColor=BFA377" />
-      <img alt="LinkedIn Profile" src="https://img.shields.io/badge/LinkedIn-Neus%20Gil-0B2530?style=for-the-badge&amp;labelColor=071B24" />
+      <img alt="LinkedIn Profile — Neus Gil" src="https://img.shields.io/badge/LinkedIn-Neus%20Gil-0B2530?style=for-the-badge&amp;labelColor=071B24" />
     </picture>
   </a>
-  -->
 </p>
 
 ---
@@ -175,7 +172,7 @@ I am a **Full Stack Web Development student** building clean, responsive, and ac
   <summary><strong>Education &amp; Training</strong></summary>
   <br />
   <ul>
-    <li><strong>Full Stack Web Development Master</strong> — <em>Conquer Blocks</em> (2026 – Present): Semantic HTML5, Sass (BEM &amp; 7-1), responsive design, JavaScript ES6+, Vite, and upcoming backend modules.</li>
+    <li><strong>Full Stack Web Development Master</strong> — <em>Conquer Blocks</em> (Oct 2024 – Present): Semantic HTML5, Sass (BEM &amp; 7-1), responsive design, JavaScript ES6+, Vite, and upcoming backend modules.</li>
     <li><strong>SEO Positioning &amp; Web Analytics (Google Analytics)</strong> — <em>2020</em>: Search optimization, keyword &amp; meta architecture, web usability, and traffic analysis.</li>
     <li><strong>Master in Business Models</strong> — <em>Madrid Chamber of Commerce · INCYDE Foundation</em> (2015): Entrepreneurship in emerging digital sectors and business planning.</li>
     <li><strong>University Mathematics Studies</strong> — <em>Autonomous University of Barcelona (UAB)</em>: Analytical foundation alongside early programming exposure.</li>
