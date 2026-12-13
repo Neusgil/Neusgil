@@ -104,8 +104,8 @@ I am a **Full Stack Web Development student** building clean, responsive, and ac
       </p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://neusgil.github.io/project-modern-art-gallery/">
-        <img src="https://raw.githubusercontent.com/Neusgil/project-modern-art-gallery/main/public/images/preview-modern-art-gallery.png" alt="Modern Art Gallery preview" width="100%" />
+      <a href="https://neusgil.github.io/modern-art-gallery-project-2page/">
+        <img src="https://raw.githubusercontent.com/Neusgil/modern-art-gallery-project-2page/main/public/images/preview-modern-art-gallery.png" alt="Modern Art Gallery preview" width="100%" />
       </a>
       <h4>Modern Art Gallery</h4>
       <p>
@@ -113,31 +113,31 @@ I am a **Full Stack Web Development student** building clean, responsive, and ac
       </p>
       <p><code>HTML5</code> &nbsp;<code>Sass</code> &nbsp;<code>Mobile-First</code> &nbsp;<code>Vite</code></p>
       <p>
-        <a href="https://neusgil.github.io/project-modern-art-gallery/"><strong>Live Demo ↗</strong></a>
+        <a href="https://neusgil.github.io/modern-art-gallery-project-2page/"><strong>Live Demo ↗</strong></a>
         &nbsp;·&nbsp;
-        <a href="https://github.com/Neusgil/project-modern-art-gallery"><strong>Code ↗</strong></a>
+        <a href="https://github.com/Neusgil/modern-art-gallery-project-2page"><strong>Code ↗</strong></a>
       </p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://neusgil.github.io/proyecto-spa-beauty/">
-        <img src="https://raw.githubusercontent.com/Neusgil/proyecto-spa-beauty/main/docs/preview_proyecto_spa.png" alt="GlowQueen Spa &amp; Beauty preview" width="100%" />
+      <a href="https://neusgil.github.io/elearning-landing-page-responsive/">
+        <img src="./assets/preview-elearning.png" alt="Skilled E-learning Landing Page preview" width="100%" />
       </a>
-      <h4>GlowQueen — Spa &amp; Beauty</h4>
+      <h4>Skilled — E-learning Landing Page</h4>
       <p>
-        Figma-based landing page focused on visual precision, modular SCSS architecture, and interactive UI enhancements in JavaScript.
+        Responsive mobile-first landing page crafted from a Figma design across mobile, tablet, and desktop layouts using BEM, CSS Grid, Flexbox, and interactive hover states.
       </p>
-      <p><code>HTML5</code> &nbsp;<code>Sass</code> &nbsp;<code>JavaScript</code> &nbsp;<code>Vite</code></p>
+      <p><code>HTML5</code> &nbsp;<code>Sass (BEM)</code> &nbsp;<code>Mobile-First</code> &nbsp;<code>Vite</code></p>
       <p>
-        <a href="https://neusgil.github.io/proyecto-spa-beauty/"><strong>Live Demo ↗</strong></a>
+        <a href="https://neusgil.github.io/elearning-landing-page-responsive/"><strong>Live Demo ↗</strong></a>
         &nbsp;·&nbsp;
-        <a href="https://github.com/Neusgil/proyecto-spa-beauty"><strong>Code ↗</strong></a>
+        <a href="https://github.com/Neusgil/elearning-landing-page-responsive"><strong>Code ↗</strong></a>
       </p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://neusgil.github.io/project-gathsession/">
-        <img src="https://raw.githubusercontent.com/Neusgil/project-gathsession/main/public/images/preview-gathsession.png" alt="GathSession Online Forum preview" width="100%" />
+      <a href="https://neusgil.github.io/gathsession/">
+        <img src="https://raw.githubusercontent.com/Neusgil/gathsession/main/public/images/preview-gathsession.png" alt="GathSession Online Forum preview" width="100%" />
       </a>
       <h4>GathSession — Online Forum</h4>
       <p>
@@ -145,9 +145,9 @@ I am a **Full Stack Web Development student** building clean, responsive, and ac
       </p>
       <p><code>HTML5</code> &nbsp;<code>Sass</code> &nbsp;<code>Vite</code></p>
       <p>
-        <a href="https://neusgil.github.io/project-gathsession/"><strong>Live Demo ↗</strong></a>
+        <a href="https://neusgil.github.io/gathsession/"><strong>Live Demo ↗</strong></a>
         &nbsp;·&nbsp;
-        <a href="https://github.com/Neusgil/project-gathsession"><strong>Code ↗</strong></a>
+        <a href="https://github.com/Neusgil/gathsession"><strong>Code ↗</strong></a>
       </p>
     </td>
   </tr>
