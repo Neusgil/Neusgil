@@ -7,19 +7,19 @@
 </p>
 
 <p align="center">
-  <a href="https://neusgil.github.io/">
+  <a href="https://neusgil.dev/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Portfolio-neusgil.github.io-E08250?style=for-the-badge&amp;labelColor=071B24" />
-      <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Portfolio-neusgil.github.io-A8471B?style=for-the-badge&amp;labelColor=0D2733" />
-      <img alt="Personal Portfolio — neusgil.github.io" src="https://img.shields.io/badge/Portfolio-neusgil.github.io-E08250?style=for-the-badge&amp;labelColor=071B24" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Portfolio-neusgil.dev-E08250?style=for-the-badge&amp;labelColor=071B24" />
+      <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Portfolio-neusgil.dev-A8471B?style=for-the-badge&amp;labelColor=0D2733" />
+      <img alt="Personal Portfolio — neusgil.dev" src="https://img.shields.io/badge/Portfolio-neusgil.dev-E08250?style=for-the-badge&amp;labelColor=071B24" />
     </picture>
   </a>
   &nbsp;
-  <a href="mailto:neussandra@outlook.com">
+  <a href="mailto:contact@neusgil.dev">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Email-neussandra%40outlook.com-0B2530?style=for-the-badge&amp;labelColor=071B24" />
-      <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Email-neussandra%40outlook.com-D3BC96?style=for-the-badge&amp;labelColor=BFA377" />
-      <img alt="Email neussandra@outlook.com" src="https://img.shields.io/badge/Email-neussandra%40outlook.com-0B2530?style=for-the-badge&amp;labelColor=071B24" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Email-contact%40neusgil.dev-0B2530?style=for-the-badge&amp;labelColor=071B24" />
+      <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Email-contact%40neusgil.dev-D3BC96?style=for-the-badge&amp;labelColor=BFA377" />
+      <img alt="Email contact@neusgil.dev" src="https://img.shields.io/badge/Email-contact%40neusgil.dev-0B2530?style=for-the-badge&amp;labelColor=071B24" />
     </picture>
   </a>
   &nbsp;
@@ -202,5 +202,5 @@ I am a **Full Stack Web Development student** building clean, responsive, and ac
 
 <p align="center">
   <em>Always learning, building, and open to connecting with people in tech.</em><br />
-  <a href="https://neusgil.github.io/">neusgil.github.io</a> · <a href="https://www.linkedin.com/in/neus-gil-dev">LinkedIn</a> · <a href="mailto:neussandra@outlook.com">neussandra@outlook.com</a>
+  <a href="https://neusgil.dev/">neusgil.dev</a> · <a href="https://www.linkedin.com/in/neus-gil-dev">LinkedIn</a> · <a href="mailto:contact@neusgil.dev">contact@neusgil.dev</a>
 </p>
